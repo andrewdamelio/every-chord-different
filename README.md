@@ -10,10 +10,24 @@ n-note scale in which no triad is a transposition of another.
 |---|---|---|---|---|---|---|---|----|----|----|----|
 | a(n) | 3 | 6 | 11 | 18 | 24 | 30 | 37 | 48 | 60 | 74 | 84 |
 
+### Modular 2-Golomb rulers (strict version)
+
+Smallest m such that Z/mZ contains an n-element set in which every nonzero
+difference occurs at most twice (Gupta and O'Bryant, arXiv:2605.14229, Open
+Problem 6, g = 2):
+
+| n | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+|---|---|---|---|---|---|---|---|----|----|----|----|
+| m | 4 | 7 | 11 | 18 | 24 | 31 | 37 | 50 | 60 | 74 | 84 |
+
+This differs from a(n) only at n = 3, 4, 8, 10, where the extremal
+triad-distinct sets contain a coset {x, x+m/3, x+2m/3}.
+
 ## Files
 
 - `triad_unique_search.c`: exhaustive search that proves each term (method in the file header)
 - `verify.py`: independent check of one example set per term
+- `modular_golomb_search.c`: exhaustive search for minimal modular g-Golomb rulers (`./modular_golomb_search 2 10` finds m = 50)
 
 ## Run
 
